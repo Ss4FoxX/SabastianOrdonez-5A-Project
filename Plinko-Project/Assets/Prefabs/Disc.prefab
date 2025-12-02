@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1002345554692393014}
   - component: {fileID: 28617927167385320}
   m_Layer: 0
-  m_Name: Disk
+  m_Name: Disc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

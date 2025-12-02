@@ -5,7 +5,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public float speed = 1;
-    public GameObject disc;
+    public GameObject Disc;
     public CameraFollow cameraFollow;
     private GameObject activeDisc;
 
@@ -27,7 +27,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         {
             Vector3 position = transform.position;
             quaternion rotation = transform.rotation;
-            activeDisc = Instantiate(disc, position, rotation);
+            activeDisc = Instantiate(Disc, position, rotation);
             cameraFollow.FollowDisc(activeDisc);
         }
     }
